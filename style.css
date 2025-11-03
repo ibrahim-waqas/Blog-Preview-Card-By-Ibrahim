@@ -1,0 +1,91 @@
+@font-face{
+	src: url(fonts/Figtree-Medium.ttf);
+	font-family: figtree;
+}
+
+*{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: figtree;
+}
+
+body{
+	background-color: #f4d04e;
+}
+
+.grid{
+	height: 100vh;
+	display: grid;
+	align-content: center;
+	justify-content: center;
+}
+
+.card{
+	border: 1px solid black;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	width: 335px;
+	border-radius: 1rem;
+	box-shadow: 8px 8px;
+	background-color: white;
+}
+
+.illustration img{
+	margin: 1rem;
+	width: 300px;
+	border-radius: 0.7rem;
+}
+
+.content .learning{
+	margin-left: 1rem;
+	margin-bottom: 0.5rem;
+	background-color: #f4d04e;
+	display: inline-block;
+	padding: 5px 12px;
+	border-radius: 5px;
+	font-size: 0.8rem;
+	font-weight: bold;
+}
+
+.content .published{
+	margin-left: 1rem;
+	margin-bottom: 1rem;
+	font-size: 0.9rem;
+}
+
+.content h3{
+	margin: 1rem;
+	font-weight: 800px;
+	cursor: pointer;
+	transition: color 0.3s ease;
+}
+
+.content h3:hover{
+	color: #f4d04e;
+}
+
+.content .paragraph{
+	margin: 1rem;
+	color: #6b6b6b;
+	font-size: 0.9rem;
+}
+
+.content .profile{
+	margin: 1rem;
+	display: flex;
+	align-items: center;
+}
+
+.content .profile img{
+	width: 25px;
+	border-radius: 50%;
+	margin-right: 5px;
+}
+
+.content .profile p{
+	font-size: 0.8rem;
+	font-weight: bold;
+}
